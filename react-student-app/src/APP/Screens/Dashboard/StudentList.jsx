@@ -17,7 +17,7 @@ function Screen() {
     axios({ method: "GET", url: `${import.meta.env.VITE_API_URL}/student/list` })
       .then((res) => {
         // console.log(res);
-        let newStudents = res?.data?.students;
+        let newStudents = res?.data?.students || [];
         console.log(newStudents);
         SetStudents(newStudents);
       })
