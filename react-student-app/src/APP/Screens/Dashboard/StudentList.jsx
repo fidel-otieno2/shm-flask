@@ -14,7 +14,7 @@ function Screen() {
 
   useEffect(() => {
     setIsLoading(true);
-    axios({ method: "GET", url: "http://127.0.0.1:5000/student/list" })
+    axios({ method: "GET", url: `${import.meta.env.VITE_API_URL}/student/list` })
       .then((res) => {
         // console.log(res);
         let newStudents = res?.data?.students;

@@ -16,7 +16,7 @@ function Screen() {
     setSucceMessage("");
     axios({
       method: "POST",
-      url: "http://127.0.0.1:5000/student/add/json",
+      url: `${import.meta.env.VITE_API_URL}/student/add/json`,
       data: {
         name,
         email,
