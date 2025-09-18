@@ -23,7 +23,7 @@ function Screen() {
       },
     })
       .then((res) => {
-        setSucceMessage("Student added.?Add Another");
+        setSucceMessage("Student added?👥 Add Another❓");
         setEmail("");
         setName("");
       })

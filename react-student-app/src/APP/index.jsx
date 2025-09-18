@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Login from "./Screens/Login";
+import Screen from "./Screens/Login";
+import Signup from "./Screens/Signup";
 import StudentDashBoard from "./Screens/Dashboard";
 import StudentAnalytics from "./Screens/Dashboard/Analytics";
 import AddStudent from "./Screens/Dashboard/Add";
@@ -10,8 +11,8 @@ function APP() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="" element={<Login />}></Route>
-        {/* Nested */}
+        <Route path="/" element={<Screen />} />
+        <Route path="/signup" element={<Signup />} />
         <Route path="/student" element={<StudentDashBoard />}>
           <Route path="" element={<StudentAnalytics />} />
           <Route path="add" element={<AddStudent />} />

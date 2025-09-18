@@ -5,6 +5,11 @@ from flask import current_app
 
 from alembic import context
 
+# Create Flask app and push context
+from app import create_app
+app = create_app()
+app.app_context().push()
+
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
 config = context.config
